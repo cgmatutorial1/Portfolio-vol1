@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Playground — Creative Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="editor-bar">
+    <div class="brand"><span class="brand-dot"></span> PLAYGROUND <span class="editor-label">SITE EDITOR</span></div>
+    <div class="editor-help">Select text or an image to edit it</div>
+    <div class="editor-actions">
+      <button id="editToggle" class="tool-button active">Edit mode: ON</button>
+      <button id="resetButton" class="tool-button">Reset</button>
+    </div>
+  </div>
+
+  <header class="nav">
+    <a class="wordmark editable" contenteditable="true" data-key="wordmark">YOUR NAME<span>®</span></a>
+    <nav>
+      <a href="#work">WORK</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">SAY HELLO ↗</a>
+    </nav>
+    <span class="availability"><i></i> AVAILABLE FOR PROJECTS</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-kicker"><span class="scribble-star">✳</span> DESIGNER / MAKER / CURIOUS HUMAN</div>
+      <h1 class="hero-title">
+        MAKING<br>
+        <span class="outline-word">GOOD</span> THINGS<br>
+        <span class="tilt-word">HAPPEN.</span>
+      </h1>
+      <div class="hero-note note-one">A little bit of<br>this, a little bit<br>of <b>that!</b> ↘</div>
+      <div class="hero-note note-two">IDEAS LIVE HERE<br><span>✳ ✳ ✳</span></div>
+      <div class="hero-sticker">KEEP<br>MAKING<br><span>✦</span></div>
+      <p class="hero-intro editable" contenteditable="true" data-key="intro">I’m a creative thinker exploring design, play and the unexpected. I turn curious questions into meaningful experiences.</p>
+      <a class="pill-link" href="#work">EXPLORE MY WORK <span>↓</span></a>
+      <div class="hero-shape shape-orange"></div>
+      <div class="hero-shape shape-blue"></div>
+    </section>
+
+    <section id="work" class="work-section">
+      <div class="section-heading">
+        <p class="eyebrow">01 / A FEW FAVOURITES</p>
+        <h2>SELECTED<br><span>PLAYTHINGS.</span></h2>
+        <p class="heading-aside">Experiments, ideas<br>& things brought to life.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card card-pink">
+          <div class="project-image image-one" data-image="project1"><span class="image-hint">CLICK TO REPLACE IMAGE</span><span class="art-label">PROJECT<br>IMAGE 01</span><span class="sunburst">✳</span></div>
+          <div class="project-meta"><div><span class="project-number">01</span><h3 class="editable" contenteditable="true" data-key="project1-title">A curious little world</h3></div><span class="project-type editable" contenteditable="true" data-key="project1-type">PLAY / EXPERIENCE</span></div>
+        </article>
+        <article class="project-card card-yellow">
+          <div class="project-image image-two" data-image="project2"><span class="image-hint">CLICK TO REPLACE IMAGE</span><span class="art-label">PROJECT<br>IMAGE 02</span><span class="smiley">☺</span></div>
+          <div class="project-meta"><div><span class="project-number">02</span><h3 class="editable" contenteditable="true" data-key="project2-title">Objects with a story</h3></div><span class="project-type editable" contenteditable="true" data-key="project2-type">OBJECT / PRODUCT</span></div>
+        </article>
+        <article class="project-card card-lilac">
+          <div class="project-image image-three" data-image="project3"><span class="image-hint">CLICK TO REPLACE IMAGE</span><span class="art-label">PROJECT<br>IMAGE 03</span><span class="flower">✿</span></div>
+          <div class="project-meta"><div><span class="project-number">03</span><h3 class="editable" contenteditable="true" data-key="project3-title">A different perspective</h3></div><span class="project-type editable" contenteditable="true" data-key="project3-type">VISUAL / STORY</span></div>
+        </article>
+        <article class="project-card card-green">
+          <div class="project-image image-four" data-image="project4"><span class="image-hint">CLICK TO REPLACE IMAGE</span><span class="art-label">PROJECT<br>IMAGE 04</span><span class="asterisk">✳</span></div>
+          <div class="project-meta"><div><span class="project-number">04</span><h3 class="editable" contenteditable="true" data-key="project4-title">Making space to play</h3></div><span class="project-type editable" contenteditable="true" data-key="project4-type">RESEARCH / PLAY</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-stamp">A BIT<br>ABOUT<br>ME <span>↙</span></div>
+      <p class="eyebrow">02 / THE HUMAN BEHIND THE WORK</p>
+      <h2 class="editable" contenteditable="true" data-key="about-title">Curious by nature.<br><em>Creative by choice.</em></h2>
+      <p class="about-copy editable" contenteditable="true" data-key="about-copy">I enjoy observing the little things, asking big questions and connecting unexpected dots. My practice moves between research, storytelling, objects and playful experiences.</p>
+      <div class="about-doodles">✳ <span>↗</span> ✿ <span>+</span> ☺</div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <p class="eyebrow">03 / YOUR TURN</p>
+      <h2>HAVE A GOOD<br><span>IDEA?</span></h2>
+      <a class="contact-link editable" contenteditable="true" data-key="email" href="mailto:hello@example.com">LET'S TALK ↗</a>
+      <div class="contact-bottom"><span>GOOD THINGS START WITH A HELLO.</span><span>✳ THANK YOU FOR STOPPING BY ✳</span></div>
+    </section>
+  </main>
+
+  <footer><span class="editable" contenteditable="true" data-key="footer-name">YOUR NAME © 2026</span><span>MADE WITH CURIOSITY ✳</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <input type="file" id="imagePicker" accept="image/*" hidden>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
